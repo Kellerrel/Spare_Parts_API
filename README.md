@@ -75,7 +75,7 @@ baidijadasid ja Windows-1257-s määratlemata baitide puhul Windows-850
 kodeeringut. API aadress on `GET /spare-parts`; vastuses on `page`,
 `page_size`, `total`, `total_pages`
 ja `items`. Iga varuosa väljad on `sn`, `name`, `stock_1` kuni `stock_5`,
-`purchase_price`, `brand` ja `price`. Andmefaili kaheksas veerg on praeguses
+`price`, `brand` ja `price_VAT`. Andmefaili kaheksas veerg on praeguses
 ekspordis tühi ja jäetakse vastusest välja. Kümnendmurrud parsitakse ka
 komaeraldajaga.
 
@@ -88,6 +88,6 @@ osalist vaste (tõstutundetu) ning neid saab kombineerida:
 
 Sorteerimine käib filtreeritud tulemuste tervikuna enne lehekülje valimist.
 Toetatud sortimisväljad on `sn`, `name`, `stock_1` kuni `stock_5`,
-`purchase_price`, `brand` ja `price`; kasvavalt sortimiseks kasuta näiteks
+`price`, `brand` ja `price_VAT`; kasvavalt sortimiseks kasuta näiteks
 `?sort=price`, kahanevalt `?sort=-price`. Vigased parameetrid annavad HTTP 400
 vastuse JSON veateatega.
